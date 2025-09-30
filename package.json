@@ -1,7 +1,11 @@
 {
+  "name": "aplicacion-clima",
+  "version": "1.0.0",
+  "description": "Aplicación para obtener información del clima en diferentes ciudades utilizando una API externa.",
+  "main": "index.js",
   "type": "module",
   "scripts": {
-    "test": "cross-env NODE_OPTIONS=--experimental-vm-modules jest"
+    "test": "cross-env NODE_OPTIONS=--experimental-vm-modules jest --coverage"
   },
   "devDependencies": {
     "jest": "^29.7.0",
