@@ -55,10 +55,21 @@ async function main() {
     rl.close();
   }
 }
-
 // Ejecuta main solo si se invoca directamente (no al importar en tests)
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   main();
 }
+function getWeatherIcon(code) {
+  // Mapeo básico usando Bootstrap Icons
+  if ([0].includes(code)) return "bi-sun text-warning"; // soleado
+  if ([1, 2].includes(code)) return "bi-cloud-sun text-primary"; // parcialmente nublado
+  if ([3, 45, 48].includes(code)) return "bi-cloud text-secondary"; // nublado/niebla
+  if ([51, 53, 55, 61, 63, 65, 80, 81, 82].includes(code)) return "bi-cloud-rain text-info"; // lluvia
+  if ([71, 73, 75].includes(code)) return "bi-snow text-light"; // nieve
+  if ([95, 96, 99].includes(code)) return "bi-cloud-lightning-rain text-dark"; // tormenta
+  return "bi-cloud"; // default
+}
 
-export { getCoordinates, getWeather, main };
+
+
+export { getCoordinates, getWeather, main, getWeatherIcon };

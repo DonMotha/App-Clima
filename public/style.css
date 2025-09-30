@@ -1,22 +1,69 @@
 body {
-  background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
-  min-height: 100vh;
+    /* Cielo azul degradado */
+    background: linear-gradient(to top, #4facfe 0%, #00f2fe 100%);
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
 }
 
+/* Título con sombra para destacar en el fondo */
 h1 {
-  font-weight: bold;
-  color: #333;
+    font-weight: 700;
+    color: #fff;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
 }
 
-.card {
-  border-radius: 15px;
-}
-
+/* Card con efecto glass */
 #weatherResult {
-  background: #ffffffd9;
+    max-width: 600px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 15px;
+    border: none;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
 }
 
+#weatherResult:hover {
+    transform: scale(1.02);
+}
+
+/* Pronóstico */
 #forecast .card {
-  border-radius: 10px;
-  background: #f8f9fa;
+    max-width: 900px;
+    margin: 0 auto;
+    border-radius: 15px;
+    border: none;
+    background: rgba(255, 255, 255, 0.85);
+    transition: transform 0.2s ease;
+}
+
+#forecast .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Etiquetas con color */
+.text-temp {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #ff6b6b;
+}
+
+.text-humidity {
+    color: #1e90ff;
+}
+
+.text-wind {
+    color: #00b894;
+}
+
+.text-rain {
+    color: #6c5ce7;
+}
+
+/* Input y botón */
+#suggestions {
+    max-width: 600px;
+    margin: 0 auto;
+    cursor: pointer;
 }
