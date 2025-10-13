@@ -1,4 +1,5 @@
 # App del Clima
+![CI](https://github.com/DonMotha/App-Clima/actions/workflows/ci.yml/badge.svg)
 
 Aplicación web para consultar el clima actual y el pronóstico de 5 días usando la API pública de Open‑Meteo (sin clave). Incluye búsqueda con sugerencias y filtro por país, interfaz responsive con Bootstrap e iconos de clima.
 
